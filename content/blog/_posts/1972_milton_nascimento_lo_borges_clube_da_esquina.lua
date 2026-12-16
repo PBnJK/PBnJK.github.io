@@ -45,11 +45,11 @@ return t.Album({
 	]]),
 	additional("About the military dictatorship", {
 		t.p([[
-			The year was 1964 and president João Goulart was doing rallies defending
+			The year was 1964 and president Jânio Quadros was doing rallies defending
 		the agrarian reform. Just a few years earlier in 1961, at the height of the
 		Cold War, he went on a trade mission to China (also visiting the Soviet Union)
 		and gave Che Guevara the Order of the Southern Cross—a sort of Brazilian Medal
-		of Honor. He fancied himself a progressive;e should have known better. next
+		of Honor. He fancied himself a progressive; he should have known better. next
 		there were marches with “Family, God and Freedom” banners, a US Navy ship stationed
 		just off the Guanabara bay and tanks parading the streets. He was swiftly
 		overthrown by the military.
