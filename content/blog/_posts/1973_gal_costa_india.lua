@@ -330,14 +330,24 @@ return t.Album({
 		writer = "Caetano Veloso",
 		personnel = personnel,
 	}, {
+		t.Note([[
+			This song is written in a very conversation-like style, which,
+		together with the usual dense poetry of MPB, makes it pretty annoying to
+		translate. Hopefully it still reads well (comments, please be nice when
+		you correct me.)
+		]]),
 		t.Lyric("00:19", "It was a small moment, a quirk of yours", "Foi um pequeno momento, um jeito"),
 		t.Lyric("00:24", "Something like that", "Uma coisa assim"),
-		t.Lyric("00:28", "A movement such that you couldn't anymore", "Era um movimento que aí você não pode mais"),
+		t.Lyric(
+			"00:28",
+			"A movement such that you couldn't anymore—",
+			"Era um movimento que aí você não pode mais"
+		),
 		t.Lyric("00:35", "Couldn't like me right", "Gostar de mim direito"),
 		t.br(),
 		t.Lyric("00:42", "It would have been on the beach, fear", "Teria sido na praia, medo"),
-		t.Lyric("00:47", "It will be a mistake", "Vai ser um erro"),
-		t.Lyric("00:49", "A word, the wrong word", "Uma palavra, a palavra errada"),
+		t.Lyric("00:47", "It will be a mistake, a word", "Vai ser um erro, uma palavra"),
+		t.Lyric("00:50", "The wrong word", "A palavra errada"),
 		t.br(),
 		t.Lyric("00:56", "Nothing, nothing", "Nada, nada"),
 		t.Lyric("01:01", "Practically nothing, nothing", "Basta nada, nada"),
@@ -346,11 +356,11 @@ return t.Album({
 			"And I almost don't like it, I don't even like it now",
 			"E eu quase não gosto, já nem gosto"
 		),
-		t.Lyric(
-			"01:10",
-			{ "The way ", t.InlineNote("you", 'The "you" is a woman'), " were suddenly looked at by us" },
-			"Do jeito que de repente você foi olhada por nós"
-		),
+		t.Lyric("01:10", {
+			"The way ",
+			t.InlineNote("you", 'The "you" is a woman (probably Gal Costa, as Caetano wrote this song for her.)'),
+			" were suddenly looked at by us",
+		}, "Do jeito que de repente você foi olhada por nós"),
 		t.br(),
 		t.Lyric("01:23", {
 			t.InlineNote(
@@ -358,8 +368,8 @@ return t.Album({
 				"This line makes it clear that the speaker is male (probably meant to be Caetano Veloso himself)"
 			),
 		}, "Porque eu sou tímido e teve um negócio"),
-		t.Lyric("01:28", "Where you asked what my sign was", "De você perguntar o meu signo"),
-		t.Lyric("01:31", "When there wasn't any sign at all", "Quando não havia signo nenhum"),
+		t.Lyric("01:28", "You asked what my star sign was", "De você perguntar o meu signo"),
+		t.Lyric("01:31", "When there wasn't any star sign at all", "Quando não havia signo nenhum"),
 		t.Lyric("01:40", "Scorpio, Sagittarius, or whatever", "Escorpião, sagitário, não sei que lá"),
 		t.br(),
 		t.Lyric("01:51", "It turned into a stupid conversation, idle chit-chat", "Ficou um papo de otário, um papo"),
@@ -376,7 +386,7 @@ return t.Album({
 			"There must be some kind of ",
 			t.InlineNote(
 				"thing",
-				"Maybe she means it in the (nowadays more common) sexual way; or maybe it's in the 70s slang-y meaning of a thing, a business, an exchange of sorts. I don't know!"
+				"Maybe she means it in the (nowadays more common) sexual way; or maybe it's in the 70s slang-y meaning of a thing, a business, an exchange of sorts. I don't know! Very, uh, forwards of Caetano if it's the former."
 			),
 			" for you and me",
 		}, "Deve haver uma transa qualquer pra você e pra mim"),
@@ -417,7 +427,7 @@ return t.Album({
 		t.Lyric("03:25", {
 			t.InlineNote(
 				"On a pure little moment of love",
-				"Wow, so this stanza is confusing. An interpretation: Just like there are these things we aren't certain about (UFOs and the nebulous future ahead) it is also uncertain whether you loving me would mean anything at all."
+				"Wow, so this stanza is confusing. An interpretation: Just like how there are these things we aren't certain about (UFOs and the nebulous future ahead,) it is also uncertain whether you loving me would mean anything at all."
 			),
 		}, "De um pequeno momento puro de amor"),
 		t.br(),

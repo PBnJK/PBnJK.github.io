@@ -11,6 +11,8 @@
 require("io")
 require("os")
 
+local util = require("util")
+
 local lfs = require("lfs")
 
 -- Traverses a folder recursively and
@@ -69,7 +71,7 @@ local function traverse_and_build_folder(input_dir, output_dir)
 				end
 			else
 				-- Matches the extension of a filepath
-				local ext = entry:match("^.+%.(.+)$")
+				local ext = util.get_extension(entry)
 
 				if ext == "lua" then
 					print("* * BUILD ..... " .. input_filename)

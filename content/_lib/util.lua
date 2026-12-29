@@ -20,6 +20,13 @@ function util.escape_html(str)
 	return (str:gsub("([&<>\"'])", escape_subs))
 end
 
+--- Extracts the extension from a string
+--- @param str string
+--- @return string
+function util.get_extension(str)
+	return str:match("^.+%.(.+)$")
+end
+
 --- Concatenates lists of strings into a nicely-formatted string
 ---
 --- This list:
